@@ -49,6 +49,26 @@ const normalizar = (texto) =>
 const ahora = () =>
   new Date().toLocaleTimeString('es-CR', { hour: '2-digit', minute: '2-digit' })
 
+function renderizarTexto(texto) {
+  const partes = texto.split(/(https?:\/\/[^\s]+)/g)
+  return partes.map((parte, i) => {
+    if (/^https?:\/\/[^\s]+$/.test(parte)) {
+      return (
+        <a
+          key={i}
+          href={parte}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="chat__enlace"
+        >
+          {parte}
+        </a>
+      )
+    }
+    return parte
+  })
+}
+
 function guardarRegistro(clave, registro) {
   try {
     const lista = JSON.parse(localStorage.getItem(clave)) ?? []
@@ -92,6 +112,9 @@ function responder(texto, productos) {
   }
   if (/stock|disponib|talla/.test(t)) {
     return 'Escríbenos el nombre de la prenda y te confirmamos el stock y las tallas disponibles.'
+  }
+  if (/suscribete a rafocchi/.test(t)) {
+    return 'Por supuesto que sí: https://www.youtube.com/@Rafocchi'
   }
   if (/hola|buenas|buenos/.test(t)) {
     return '¡Hola! ¿En qué podemos ayudarte hoy?'
@@ -356,7 +379,7 @@ function Chat({ activo }) {
       <div className="chat__lista" ref={lista} role="log" aria-live="polite">
         {mensajes.map((m) => (
           <div key={m.id} className={`chat__msg chat__msg--${m.de}`}>
-            {m.texto}
+            {renderizarTexto(m.texto)}
             <span className="chat__hora">{m.hora}</span>
           </div>
         ))}
