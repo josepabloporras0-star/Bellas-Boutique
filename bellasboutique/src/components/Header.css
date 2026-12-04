@@ -8,6 +8,7 @@
   position: sticky;
   top: 0;
   z-index: 10;
+  gap: 16px;
 }
 
 .header__logo {
@@ -20,16 +21,19 @@
   font-style: normal;
   line-height: 1;
   color: var(--color-primario-oscuro);
+  flex-shrink: 0;
 }
 
 .header__pato {
   height: 44px;
   width: auto;
+  flex-shrink: 0;
 }
 
 .header__nav {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 32px;
 }
 
@@ -38,6 +42,7 @@
   padding-bottom: 4px;
   border-bottom: 2px solid transparent;
   transition: color 0.2s, border-color 0.2s;
+  white-space: nowrap;
 }
 
 .header__nav a:hover {
@@ -88,4 +93,53 @@
 .header__nav a.header__perfil:hover,
 .header__nav a.header__perfil.active {
   color: var(--color-enlace);
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .header {
+    padding: 12px 24px;
+  }
+
+  .header__logo {
+    font-size: 2.1rem;
+  }
+
+  .header__nav {
+    gap: 16px;
+  }
+}
+
+/* Celular */
+@media (max-width: 640px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 14px;
+    gap: 8px;
+  }
+
+  .header__logo {
+    font-size: 1.85rem;
+    gap: 8px;
+  }
+
+  .header__pato {
+    height: 34px;
+  }
+
+  .header__nav {
+    width: 100%;
+    justify-content: center;
+    gap: 10px 14px;
+  }
+
+  .header__nav a {
+    font-size: 0.82rem;
+    padding-bottom: 2px;
+  }
+
+  .header__carrito img {
+    height: 20px;
+  }
 }
