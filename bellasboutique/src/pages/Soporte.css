@@ -1,0 +1,356 @@
+.soporte {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 48px 64px;
+}
+
+.soporte__migas {
+  margin: 0 0 16px;
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  color: var(--color-titulo);
+}
+
+.soporte__encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.soporte__titulo {
+  margin: 0 0 8px;
+  font-family: var(--fuente-titulos);
+  font-weight: 400;
+  font-size: 2.5rem;
+  color: var(--color-titulo);
+}
+
+.soporte__sub {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--color-enlace);
+}
+
+.soporte__estado {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--color-fondo-suave);
+  font-size: 0.8rem;
+  color: var(--color-titulo);
+}
+
+.soporte__punto {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-primario);
+}
+
+.soporte__tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.soporte__tab {
+  padding: 14px 12px;
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+  background: var(--color-superficie);
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: var(--color-texto);
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.soporte__tab:hover {
+  border-color: var(--color-primario);
+}
+
+.soporte__tab--activa {
+  border-color: var(--color-primario);
+  background: var(--color-primario);
+  color: var(--color-sobre-primario);
+}
+
+.soporte__panel {
+  padding: 28px;
+  border: 1px solid var(--color-borde);
+  border-radius: 12px;
+  background: var(--color-superficie);
+}
+
+.soporte__panel[hidden] {
+  display: none;
+}
+
+.soporte__seccion {
+  margin: 0 0 6px;
+  font-family: var(--fuente-titulos);
+  font-weight: 400;
+  font-size: 1.6rem;
+  color: var(--color-titulo);
+}
+
+.soporte__lead {
+  margin: 0 0 20px;
+  font-size: 0.9rem;
+  color: var(--color-enlace);
+}
+
+.faq {
+  display: grid;
+  gap: 8px;
+}
+
+.faq details {
+  padding: 14px 16px;
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+}
+
+.faq details[open] {
+  background: var(--color-fondo-suave);
+}
+
+.faq summary {
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.faq p {
+  margin: 10px 0 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.soporte__form {
+  display: grid;
+  gap: 18px;
+  max-width: 560px;
+}
+
+.soporte .campo textarea {
+  width: 100%;
+  min-height: 140px;
+  padding: 11px 14px;
+  border: 1px solid var(--color-borde);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  resize: vertical;
+}
+
+.soporte .campo textarea:focus {
+  outline: 2px solid var(--color-primario);
+  outline-offset: 1px;
+  border-color: var(--color-primario);
+}
+
+.soporte__pregunta {
+  margin: 0 0 12px;
+  font-size: 0.95rem;
+}
+
+.estrellas {
+  display: flex;
+  gap: 6px;
+}
+
+.estrella {
+  padding: 0;
+  border: none;
+  background: none;
+  font-size: 2.2rem;
+  line-height: 1;
+  color: var(--color-primario);
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.estrella:hover {
+  transform: scale(1.15);
+}
+
+.soporte__leyenda {
+  margin: 8px 0 0;
+  font-size: 0.75rem;
+  color: var(--color-titulo);
+}
+
+.soporte__btn {
+  justify-self: start;
+  padding: 12px 24px;
+  border: 1px solid var(--color-primario);
+  border-radius: 6px;
+  background: var(--color-primario);
+  color: var(--color-sobre-primario);
+  font-family: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.soporte__btn:hover:not(:disabled) {
+  background: var(--color-primario-oscuro);
+}
+
+.soporte__btn--secundario {
+  background: transparent;
+  color: var(--color-enlace);
+}
+
+.soporte__btn--secundario:hover:not(:disabled) {
+  background: var(--color-fondo-suave);
+}
+
+.soporte__error {
+  margin: 0;
+  padding: 10px 14px;
+  border: 1px solid var(--color-alerta);
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: var(--color-alerta);
+}
+
+.soporte__ok {
+  max-width: 560px;
+  padding: 24px;
+  border-radius: 12px;
+  background: var(--color-fondo-suave);
+}
+
+.soporte__ok h3 {
+  margin: 0 0 8px;
+  font-family: var(--fuente-titulos);
+  font-weight: 400;
+  font-size: 1.4rem;
+  color: var(--color-titulo);
+}
+
+.soporte__ok p {
+  margin: 0 0 16px;
+  font-size: 0.9rem;
+}
+
+.chat {
+  display: grid;
+  gap: 14px;
+  max-width: 640px;
+}
+
+.chat__lista {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 340px;
+  padding: 16px;
+  overflow-y: auto;
+  border: 1px solid var(--color-borde);
+  border-radius: 12px;
+  background: var(--color-fondo);
+}
+
+.chat__msg {
+  max-width: 80%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.chat__msg--asistente {
+  align-self: flex-start;
+  background: var(--color-fondo-suave);
+}
+
+.chat__msg--cliente {
+  align-self: flex-end;
+  background: var(--color-primario);
+  color: var(--color-sobre-primario);
+}
+
+.chat__hora {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.7rem;
+  opacity: 0.7;
+}
+
+.chat__escribiendo {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--color-titulo);
+}
+
+.chat__atajos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chat__atajo {
+  padding: 7px 14px;
+  border: 1px solid var(--color-borde);
+  border-radius: 999px;
+  background: var(--color-superficie);
+  font-family: inherit;
+  font-size: 0.8rem;
+  color: var(--color-enlace);
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.chat__atajo:hover {
+  border-color: var(--color-primario);
+  background: var(--color-fondo-suave);
+}
+
+.chat__form {
+  display: flex;
+  gap: 10px;
+}
+
+.chat__form input {
+  flex: 1;
+  min-width: 0;
+  padding: 11px 14px;
+  border: 1px solid var(--color-borde);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.chat__form input:focus {
+  outline: 2px solid var(--color-primario);
+  outline-offset: 1px;
+  border-color: var(--color-primario);
+}
+
+@media (max-width: 800px) {
+  .soporte {
+    padding: 16px 20px 48px;
+  }
+
+  .soporte__titulo {
+    font-size: 2rem;
+  }
+
+  .soporte__tabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .soporte__panel {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,46 @@
+:root {
+  --color-primario: #3835e3;        
+  --color-primario-oscuro: #1D4ED8; 
+  --color-fondo-suave: #FFFFFF;     
+  --color-acento: #ffffff;          
+  --color-texto: #1E293B;           
+  --color-borde: #0055c5;           
+  --color-blanco: #ffffff;        
+  --color-superficie: #ffffff;   
+
+  --fuente-titulos: 'Playfair Display', serif;
+  --fuente-texto: 'Inter', sans-serif;
+  --fuente-logo: 'Birthstone', cursive;
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fuente-texto);
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+input,
+select,
+textarea {
+  background-color: var(--color-superficie);
+  color: var(--color-texto);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.contenido {
+  flex: 1;
+}
